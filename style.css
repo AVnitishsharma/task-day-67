@@ -60,7 +60,7 @@ body{
   z-index: 1;
 }
 .card-button{
-  background-color: rgba(255, 0, 0, 0.352);
+  background-color: rgba(255, 0, 0, 0.541);
   border: 2px solid rgba(255, 0, 0, 0.668);
   color: #fff;
   font-weight: bold;
@@ -71,4 +71,9 @@ body{
   bottom: 5px;
   right: 20px;
   z-index: 1;
+  transition: all 0.3s ease-in-out;
+}
+.card-button:hover{
+  background-color: red;
+  border: 2px solid darkred;
 }
